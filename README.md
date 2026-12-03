@@ -1,7 +1,7 @@
 Ibrahim Al-Wosabi
 
 <p align="center">
-  <img src="assets/profile-banner.gif" width="100%" alt="Ibrahim Al-Wosabi Animated Developer Banner">
+  <img src="https://drive.google.com/file/d/1LVGRPThrYsfvpu1yYnp5oqyMBvfWDEAN/view?usp=drivesdk" width="100%" alt="Ibrahim Al-Wosabi Animated Developer Banner">
 </p><p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=00CFFF&center=true&vCenter=true&width=650&lines=Software+Developer;Artificial+Intelligence+Enthusiast;Machine+Learning+Researcher;Building+Ideas+Into+Reality" alt="Developer Roles">
 </p><p align="center">
